@@ -1,7 +1,7 @@
 # RDHEI — Reversible Data Hiding in Encrypted Images
 
-> **BPP + AGP + Huffman Adaptatif + Chiffrement Chaotique Total (8 bits)**  
-> Méthode originale combinant les travaux de Wu et al. (2019) et Qin et al. (2022)
+> **BPP + AGP + Huffman Adaptatif + Chiffrement Chaotique Total (8 bits)**
+
 
 ---
 
